@@ -1,58 +1,23 @@
-:root{--or:#1565d8;--or-d:#0d47a1;--or-l:#eaf2ff;--ink:#0b1f44;--fg:#2b2f38;--muted:#6b7280;--bg:#f3f7fd;--card:#ffffff;--bd:#dce6f7}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--fg);background:var(--bg);line-height:1.7}
-header.top{background:var(--ink);color:#fff;padding:22px 0}
-.wrap{max-width:760px;margin:0 auto;padding:0 18px}
-.logo{display:block;font-weight:800;font-size:1.7rem;letter-spacing:.04em;color:#fff;text-decoration:none}
-.sub{color:#fff;font-size:.95rem;margin-top:2px}
-main.wrap{padding-top:36px;padding-bottom:48px}
-.eyebrow{color:var(--or);font-weight:700;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;margin:0 0 10px}
-h1{font-size:2.1rem;line-height:1.2;margin:0 0 14px;color:var(--ink)}
-.lead{font-size:1.05rem;color:var(--fg)}
-.meta{font-size:.92rem;color:var(--muted);margin:14px 0 26px}
-.meta b{color:var(--ink)}
-.card{background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:24px 22px;margin:18px 0;box-shadow:0 1px 3px rgba(20,20,26,.04)}
-.card h2{font-size:1.3rem;margin:0 0 6px;color:var(--ink)}
-.card h2::after{content:"";display:block;width:34px;height:3px;background:var(--or);border-radius:2px;margin-top:8px}
-.card h3{font-size:1.05rem;margin:22px 0 6px;color:var(--ink)}
-.card p,.card li{color:var(--fg)}
-.link-card{display:block;text-decoration:none;color:inherit}
-.link-card .ic{width:42px;height:42px;border-radius:12px;background:var(--or-l);color:var(--or);display:flex;align-items:center;justify-content:center;font-weight:800;margin-bottom:14px}
-.link-card h3{margin:0 0 6px;font-size:1.2rem;color:var(--ink)}
-.link-card p{margin:0 0 10px;color:var(--muted);font-size:.95rem}
-.link-card span{color:var(--or);font-weight:700;font-size:.95rem}
-.toc{list-style:none;counter-reset:t;padding:0;margin:8px 0 0}
-.toc li{counter-increment:t;margin:6px 0}
-.toc li::before{content:counter(t) ".";color:var(--ink);font-weight:700;margin-right:8px}
-.toc a{color:var(--or);font-weight:700;text-decoration:none}
-a{color:var(--or)}
-ul{padding-left:20px}
-li::marker{color:var(--or)}
-table{width:100%;border-collapse:collapse;font-size:.94rem;margin-top:8px}
-th{background:var(--ink);color:#fff;text-align:left;padding:9px 10px}
-td{padding:9px 10px;border-bottom:1px solid var(--bd);vertical-align:top}
-.btn{display:block;text-align:center;background:var(--or);color:#fff;text-decoration:none;font-weight:700;padding:15px 22px;border-radius:12px;margin:18px 0 8px}
-.btn:hover{background:var(--or-d)}
-.callout{background:var(--or-l);border:1px solid #c9dcfb;border-left:5px solid var(--or);border-radius:14px;padding:18px 20px;margin:20px 0}
-.callout h3{margin:0 0 6px;color:var(--ink)}
-.note{background:#f1f1f4;border-left:4px solid var(--or);border-radius:10px;padding:14px 16px;margin:18px 0}
-footer.bottom{background:var(--ink);color:#c9c9d2;text-align:center;font-size:.88rem;padding:26px 18px}
-footer.bottom a{color:#7db6ff;text-decoration:none}
-footer.bottom p{margin:4px 0}
-@media(max-width:480px){h1{font-size:1.7rem}}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0}
-.grid .card{margin:0}
-.sec-title{font-size:1.2rem;color:var(--ink);margin:34px 0 0}
-.sec-title::after{content:"";display:block;width:34px;height:3px;background:var(--or);border-radius:2px;margin-top:8px}
-.feat h3{margin:12px 0 6px;font-size:1.05rem;color:var(--ink)}
-.feat p{margin:0;color:var(--muted);font-size:.93rem}
-.feat .ic{width:42px;height:42px;border-radius:12px;background:var(--or-l);color:var(--or);display:flex;align-items:center;justify-content:center;font-weight:800}
-.hero{background:var(--ink);color:#fff;border-radius:18px;padding:28px 24px;margin:0 0 8px}
-.hero .eyebrow{margin-bottom:8px}
-.hero h1{color:#fff;margin:0 0 10px}
-.hero .lead{color:#d7d7df;margin:0}
-@media(max-width:560px){.grid{grid-template-columns:1fr}}
-header.top{background:var(--or)}
-.hero .eyebrow{color:#7db6ff}
-.hero{background:linear-gradient(135deg,#0b1f44,#1565d8)}
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Trophy Manage</title><link rel="stylesheet" href="style.css"></head><body>
+<header class="top"><div class="wrap"><a class="logo" href="index.html">TROPHY MANAGE</a><div class="sub">Legal</div></div></header>
+<main class="wrap">
+<div class="hero"><p class="eyebrow">Trophy Technologies</p>
+<h1>Welcome to Trophy Manage</h1>
+<p class="lead">The admin and operator app for managing scooter fleets. Find the information and support you need in one place.</p></div>
+
+<h2 class="sec-title">Legal and support</h2>
+<div class="grid">
+<a class="card link-card" href="privacy-policy.html"><div class="ic">P</div><h3>Privacy Policy</h3><p>Learn how Trophy Manage collects, uses, and protects your information.</p><span>Read Privacy Policy &rarr;</span></a>
+<a class="card link-card" href="delete-account.html"><div class="ic">&times;</div><h3>Delete Account</h3><p>Find out how to request deletion of your Trophy Manage account.</p><span>Account Deletion &rarr;</span></a>
+<a class="card link-card" href="mailto:support@trophytechs.com"><div class="ic">&#9993;</div><h3>Contact Support</h3><p>Need help? Send us an email and we will get back to you.</p><span>support@trophytechs.com &rarr;</span></a>
+<a class="card link-card" href="privacy-policy.html#collect"><div class="ic">i</div><h3>Your Data</h3><p>See exactly what information the app collects and why.</p><span>Information we collect &rarr;</span></a>
+</div>
+
+<h2 class="sec-title">What you can do in the app</h2>
+<div class="grid">
+<div class="card feat"><div class="ic">M</div><h3>Fleet Map</h3><p>See scooters on the map with their battery, lock state and status, and send commands.</p></div>
+<div class="card feat"><div class="ic">O</div><h3>Operators</h3><p>Admins create and manage operator accounts and assign them to zones.</p></div>
+<div class="card feat"><div class="ic">Z</div><h3>Service Zones</h3><p>Manage the areas where scooters operate and turn zones on or off.</p></div>
+<div class="card feat"><div class="ic">R</div><h3>Reports</h3><p>Track rides, events and organization statistics from the dashboard.</p></div>
+</div>
+</main><footer class="bottom"><p>&copy; 2026 Trophy Technologies. All rights reserved.</p><p>Trophy Manage mobile application &middot; <a href="mailto:support@trophytechs.com">support@trophytechs.com</a></p><p>Powered by <b style="color:#7db6ff">Trophy Technologies</b></p></footer></body></html>
